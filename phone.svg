@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 780" width="360" height="780">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#2a3bff"/>
+      <stop offset="1" stop-color="#06103a"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" x2="1">
+      <stop offset="0" stop-color="rgba(255,255,255,0.06)"/>
+      <stop offset="1" stop-color="rgba(255,255,255,0.02)"/>
+    </linearGradient>
+  </defs>
+
+  <!-- phone body -->
+  <rect x="10" y="10" width="340" height="760" rx="40" fill="#0b0b0b" />
+
+  <!-- screen -->
+  <rect x="34" y="74" width="292" height="632" rx="26" fill="url(#g1)" />
+
+  <!-- subtle glass reflection -->
+  <rect x="34" y="74" width="292" height="632" rx="26" fill="url(#glass)" opacity="0.25"/>
+
+  <!-- notch / camera -->
+  <circle cx="180" cy="48" r="6" fill="#000" opacity="0.6" />
+
+  <!-- small screen details (rings) -->
+  <g opacity="0.08" fill="#fff">
+    <circle cx="120" cy="200" r="8"/>
+    <circle cx="240" cy="420" r="6"/>
+  </g>
+</svg>
